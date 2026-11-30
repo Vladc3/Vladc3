@@ -4,7 +4,6 @@
 
 <p align="center"><sub>Networking · Windows Server and Active Directory · Linux · Containers · Programming (Python, C#, SQL) · Security · Hardware</sub></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Vladc3/Vladc3/output/activity.svg" width="800" alt="Contribution activity over the last year with current and longest streak" /></p>
 
 <p align="center">
 <a href="mailto:vova.builds.sec@gmail.com"><img src="https://img.shields.io/badge/e--mail-vova.builds.sec%40gmail.com-F5B454?style=flat-square&labelColor=101316" alt="E-mail" /></a>
